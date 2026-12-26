@@ -2,6 +2,8 @@
 
 # sesh
 
+> Fork of [dariogriffo/sesh-debian](https://github.com/dariogriffo/sesh-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **Smart session manager for tmux.**
 
 ![GitHub Release](https://img.shields.io/github/v/release/joshmedeski/sesh?display_name=tag)

@@ -1,9 +1,9 @@
 Package: sesh
-Version: sesh_VERSION-BUILD_VERSION~griffo
+Version: sesh_VERSION-BUILD_VERSION~gaofn
 Section: utils
 Priority: optional
 Architecture: SUPPORTED_ARCHITECTURES
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://github.com/joshmedeski/sesh
 Depends: tmux
 Suggests: fzf, zoxide, gum, git, wl-clipboard | xclip | xsel
